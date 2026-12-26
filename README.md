@@ -1,50 +1,47 @@
+<div align="center">
+
 # Meta Tag Checker
 
-**Free meta tag checker — validate title, description, Open Graph, and Twitter Card tags for any URL.**
+**Check a page's title, description, Open Graph and Twitter Card tags before you share it.**
 
-[![Try It Free](https://img.shields.io/badge/Try%20It%20Free-royalplugins.com-blue?style=for-the-badge)](https://royalplugins.com/tools/meta-tag-checker/)
+[Check a page](https://royalplugins.com/tools/meta-tag-checker/) · [All free tools](https://royalplugins.com/tools/) · [SEObolt](https://royalplugins.com/seobolt/)
 
-## About
-
-Meta tags control how your content appears across Google, Facebook, LinkedIn, Twitter, and every other platform that previews links. A missing Open Graph image tag means your shared links look bare. A truncated title tag means lost clicks. A broken Twitter Card means your content blends into the noise instead of standing out.
-
-The Meta Tag Checker from Royal Plugins scans any URL and reports exactly what search engines and social platforms will see. It checks your title tag, meta description, all Open Graph properties, Twitter Card tags, and more. You get character and pixel counts for title and description so you know precisely whether your text will be truncated. The social media preview shows you how your link will render when shared on Facebook, Twitter, and LinkedIn.
-
-Built for developers, SEO professionals, and content creators who want to get every detail right before publishing. The tool is free to use, supports bulk URL checking, and flags missing tags so nothing slips through the cracks.
-
-## Features
-
-- Check title tag and meta description with character and pixel counts
-- Open Graph tag validation including og:title, og:description, og:image, and og:type
-- Twitter Card validation for summary, summary_large_image, and other card types
-- Visual social media preview for Facebook, Twitter, and LinkedIn
-- Bulk URL checking for auditing entire sites
-- Missing tag detection with recommendations for required properties
-- Instant results with no account or sign-up needed
-
-## More Free WordPress Tools
-
-Explore other free tools from Royal Plugins:
-
-- [SERP Preview](https://royalplugins.com/tools/serp-preview/) — Preview how your pages look in Google search results
-- [Schema Validator](https://royalplugins.com/tools/schema-validator/) — Validate JSON-LD structured data and preview rich snippets
-- [SSL Checker](https://royalplugins.com/tools/ssl-checker/) — Verify SSL certificate status and expiry for any domain
-- [Plugin Graveyard](https://royalplugins.com/plugin-graveyard/) — Track abandoned WordPress plugins and find alternatives
-
-## Free WordPress Plugins
-
-- [Royal Links](https://royalplugins.com/royal-links/) — Internal and external link management for WordPress
-- [Royal SMTP](https://royalplugins.com/royal-smtp/) — Reliable email delivery for WordPress
-- [SEObolt](https://royalplugins.com/seobolt/) — Lightweight SEO optimization for WordPress
-- [Royal MCP](https://royalplugins.com/royal-mcp/) — Model Context Protocol integration for WordPress
-
-## Disclaimer
-
-This tool fetches and analyzes meta tags from publicly accessible URLs. Results reflect the tags present at the time of the check. Actual rendering on social platforms and search engines may vary based on caching, platform-specific rules, and other factors outside our control.
+</div>
 
 ---
-<p align="center">
-  <strong>Built by <a href="https://royalplugins.com">Royal Plugins</a></strong><br/>
-  Lightweight, security-first WordPress plugins.<br/>
-  © 2026 Royal Plugins. All rights reserved.
-</p>
+
+A shared link shows up with no image. A search result cuts off halfway through the title. A finished page never appears in Google because a noindex tag was left on. The cause is often a tag you can't see on the page. This checker lists the tags and tells you which need work.
+
+## What it reads
+
+- **Search tags:** title and description with their lengths, canonical URL and robots setting
+- **Sharing tags:** Open Graph title, description, image and URL, plus the Twitter Card tags
+- **Page basics:** viewport, character encoding and favicon
+- **For information:** keywords and hreflang, which never lower your grade
+
+Each result is marked pass, warning or fail with advice, and a mock Google listing shows your title and description together.
+
+## How to use it
+
+1. Paste a public address into the [meta tag checker](https://royalplugins.com/tools/meta-tag-checker/).
+2. Work through the fails first, then the warnings.
+3. Publish your changes, clear your cache and run it again.
+
+## Questions
+
+**Can it see tags added by JavaScript?**
+No. Our server fetches the page's HTML as delivered, and your browser then analyzes that copy. Tags added later by a script won't show.
+
+**Can I check several pages at once?**
+No. It checks one address at a time.
+
+**How do I fix these tags in WordPress?**
+An SEO plugin is the usual way. [SEObolt](https://royalplugins.com/seobolt/), our paid one, lets you edit titles, descriptions and social tags for each page.
+
+## About this repository
+
+Documentation only: what the checker does and where to find it. You won't find the tool's source here.
+
+---
+
+More from Royal Plugins: [SEObolt](https://github.com/royalplugins/seobolt) · [SERP preview](https://github.com/royalplugins/serp-preview) · [Schema validator](https://github.com/royalplugins/schema-validator) · [SEObolt SEO Checker for Chrome](https://github.com/royalplugins/seobolt-chrome-extension) · [Royal MCP](https://github.com/royalplugins/royal-mcp)
